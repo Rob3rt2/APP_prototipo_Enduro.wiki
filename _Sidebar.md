@@ -1,1 +1,0 @@
-https://github.com/Rob3rt2/APP_prototipo_Enduro.wiki.git
