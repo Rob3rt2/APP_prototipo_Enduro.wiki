@@ -11,4 +11,4 @@
 
 ##  Design tela Gameplay e organização de Widgets  
 
-![Prototipo app enduro - aba Gameplay](https://github.com/Rob3rt2/APP_prototipo_Enduro/assets/127865166/77200ea0-6b55-40e8-8db5-0194decc7587)
+![Prototipo app enduro - aba Gameplay](https://github.com/Rob3rt2/APP_prototipo_Enduro/assets/127865166/543e2c51-45c4-49d6-8a6b-c772023cb49f)
