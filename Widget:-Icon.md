@@ -13,4 +13,5 @@
   color: "cor do icone", 
 
   size: "tamanho do icone"
+
 )
