@@ -4,8 +4,8 @@
  
 ### principais parâmetros
 
-- parâmetro: appbar: AppBar()
+- parâmetro: appbar: AppBar() // cria a Appbar do aplicativo
 
-- parâmetro: title: const Text( "seu titulo")
+- parâmetro: title: const Text( "seu titulo") // insere o titulo nela
 
-- parâmetro: icon{}
+- parâmetro: icon{} // adiciona o ícone na Appbar
