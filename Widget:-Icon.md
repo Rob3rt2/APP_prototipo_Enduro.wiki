@@ -8,10 +8,10 @@
 
 ### Principais Parâmetros
 
-- icon( icon."nome do icone", 
+- icon( icon."nome do icone", // parâmetro do icone
 
-  color: "cor do icone", 
+  color: "cor do icone", // cor do icone
 
-  size: "tamanho do icone"
+  size: "tamanho do icone" // tamanho do icone
 
 )
