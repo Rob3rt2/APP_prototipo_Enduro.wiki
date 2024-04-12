@@ -4,10 +4,10 @@
 
 ### Principais parâmetros
 
-- Text( 'index: "nome da aba")
+- Text( 'index: "nome da aba") // adiciona texto na aplicação
 
--  bottomNavigationBar: BottomNavigationBar()
+-  bottomNavigationBar: BottomNavigationBar() // é uma barra de navegação que fica na parte inferior do aplicativo.
 
-- icon: Icon(Icons."nome do icone que será usado")
+- icon: Icon(Icons."nome do icone que será usado") // parâmetro para adicionar icone
 
-- label: "nome abaixo do icone"
+- label: "nome abaixo do icone" // parâmetro para adicionar nome abaixo do icone
