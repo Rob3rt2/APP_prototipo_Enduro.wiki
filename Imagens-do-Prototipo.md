@@ -2,7 +2,8 @@
  
 ##  Design tela Inicial e organização de Widgets  
 
-![Prototipo APP enduro](https://github.com/Rob3rt2/APP_prototipo_Enduro/assets/127865166/40328cd4-a78b-4c25-bbb6-f9dcacdf0ed7)
+![prototipo](https://github.com/Rob3rt2/APP_prototipo_Enduro/assets/127865166/275d0c24-ad26-4af3-80d5-00c2dc1950e1)
+
 
 ##  Design tela Game e organização de Widgets  
 
