@@ -9,6 +9,6 @@
 
 - Const Image ( 
 
-image.Network("endereço da imagem")
+image.Network("endereço da imagem") // adicionar a imagem do jogo no aplicativo
 
   )
