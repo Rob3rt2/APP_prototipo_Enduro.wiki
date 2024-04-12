@@ -8,11 +8,11 @@
 
 - Const Column(
 
-   children: <widgets>[
+   children: "<widgets>" [
 
-   Text("informações a serem incluidas")
+   Text("informações a serem incluidas") // parâmetro para adicionar texto
    
-   Image( image.Network("endereço da imagem))
+   Image( image.Network("endereço da imagem)) //  parâmetro para adicionar imagem
 
 ])
 
