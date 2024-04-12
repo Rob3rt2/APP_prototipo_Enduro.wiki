@@ -4,8 +4,8 @@
 
 ### Principais Parâmetros
 
--  floatingActionButton: FloatingActionButton()
+-  floatingActionButton: FloatingActionButton() // parâmetro para adicionar botão no aplicativo
 
-- tooltip: "nome do botão ou sua ação"
+- tooltip: "nome do botão ou sua ação" // parâmetro para adicionar nome no botão
 
-- icon(icon. "nome do icone")
+- icon(icon. "nome do icone") // parâmetro para o icone
