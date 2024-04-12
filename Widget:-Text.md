@@ -4,4 +4,4 @@
 
 ### Principais parâmetros
 
-- text: const text("texto a ser inserido")
+- text: const text("texto a ser inserido") // parâmetro para adicionar texto
