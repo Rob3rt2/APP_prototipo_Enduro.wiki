@@ -16,3 +16,6 @@ Também foi criada uma página com imagens do jogo para que o usuário possa ver
 ![image](https://github.com/Rob3rt2/APP_prototipo_Enduro/assets/128494725/b7eb214d-43c4-45a6-938f-d70374d18c24) <br>
 
 Para a parte de navegação, inicialmente era para ser o widget Bottom Navigation Bar, no entanto, não foi possível adicionar este widget por algumas complicações, então optamos por utilizar a navegação pela App Bar.
+
+## Vídeo da navegação
+https://github.com/Rob3rt2/APP_prototipo_Enduro/assets/128494725/b4d1d734-1534-4337-9a57-1b7a84bafcb9
