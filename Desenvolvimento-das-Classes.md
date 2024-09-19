@@ -27,3 +27,6 @@ Código depois das alterações:
 ![image](https://github.com/user-attachments/assets/ce1ac382-8dd5-48a0-86e5-ebd07efcdd5c)
 
 A classe JogoSimilar guarda os jogos que tem a temática similar a de Enduro tendo a funcionalidade de um carrossel informativo contendo o titulo, uma imagem, uma breve descrição, a desenvolvedora, os consoles que o jogo roda, o modo de jogo e os gêneros em que o jogo se encaixa e conta com os métodos de avançar, voltar e mudar automaticamente o index. A classe foi implementada no arquivo de mesmo nome, as instâncias foram feitas na página JogoSimPag - com ligação ao arquivo onde a classe está - usando uma lista e os métodos avancar e voltar foram também implementados, porém por dificuldades técnicas o método "mudarAutoJogoSim" não foi implementado (apesar de várias tentativas). <br>
+
+## GRAVAÇÃO DA TELA
+<a href="https://drive.google.com/file/d/1m54GHjZj3N8yTNnjkuWFk32P5JO4Q5qR/view?usp=drive_link"> Link da gravação </a>
