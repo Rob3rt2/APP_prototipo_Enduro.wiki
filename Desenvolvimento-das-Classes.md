@@ -10,4 +10,5 @@ Como parte inicial do desenvolvimento das classes, foi elaborado um documento co
 E juntamente disso, foi elaborado o seguinte diagrama de classes:
 ![diagrama de classes pdm drawio](https://github.com/user-attachments/assets/5249078f-b300-4e21-9797-35d1c3e82913) <br>
 Onde cada classe vai funcionar do seguinte modo: <br>
-A classe Evento guarda os eventos que ocorrem no jogo com seu nome, uma imagem do evento e sua descrição, ela teria a funcionalidade de um carrossel contando com métodos de 
+A classe Evento guarda os eventos que ocorrem no jogo com seu nome, uma imagem do evento e sua descrição, ela teria a funcionalidade de um carrossel contando com métodos para avançar, voltar e mudar automaticamente o index. No entanto, a responsável por implementar esta classe desistiu de implementar por dificuldades, sequer pediu ajuda sobre como fazer o carrossel. <br>
+A classe Enduro
