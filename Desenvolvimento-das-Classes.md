@@ -3,7 +3,7 @@ Gabriele Batista Sousa e Yuri Telis Garcia
 
 ## DIVISÃO DE TAREFAS
 - Responsável pela implementação das classes Enduro e Eventos: Gabriele.
-- Responsável pela implementação da classe JogosSim, por toda a documentação e pelas atualizações do aplicativo: Yuri.
+- Responsável pela implementação da classe JogoSimilar, por toda a documentação e todas as atualizações do aplicativo: Yuri.
 
 ## DESENVOLVIMENTO
 Como parte inicial do desenvolvimento das classes, foi elaborado um documento com as atualizações a serem feitas no projeto que inicialmente eram:
