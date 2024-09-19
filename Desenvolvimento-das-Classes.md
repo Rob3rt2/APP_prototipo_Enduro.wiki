@@ -8,5 +8,6 @@ Como parte inicial do desenvolvimento das classes, foi elaborado um documento co
 - A página sobre o jogo será alterada, tendo informações sobre como o jogo funciona, a desenvolvedora do jogo e o console onde é possível jogá-lo e tirando informações que passarão a ser do carrossel de eventos.
 - Implementação de um carrossel de imagens para os eventos que ocorrem no jogo com uma descrição para cada um, onde o usuário irá conseguir mexer manualmente ou deixar o carrossel ir passando as informações automaticamente. <br>
 E juntamente disso, foi elaborado o seguinte diagrama de classes:
-![diagrama de classes pdm drawio](https://github.com/user-attachments/assets/bb6dac66-d58c-45e0-a969-45dab72caa2f) <br>
-
+![diagrama de classes pdm drawio](https://github.com/user-attachments/assets/5249078f-b300-4e21-9797-35d1c3e82913) <br>
+Onde cada classe vai funcionar do seguinte modo: <br>
+A classe Evento guarda os eventos que ocorrem no jogo com seu nome, uma imagem do evento e sua descrição, ela teria a funcionalidade de um carrossel contando com métodos de 
