@@ -3,7 +3,7 @@ Gabriele Batista Sousa e Yuri Telis Garcia
 
 ## DIVISÃO DE TAREFAS
 - Responsável pela implementação das classes Enduro e Eventos: Gabriele.
-- Responsável pela implementação da classe JogoSimilar, por toda a documentação e todas as atualizações do aplicativo: Yuri.
+- Responsável pela implementação da classe JogoSimilar, por toda a documentação e todas as atualizações e revisões do aplicativo: Yuri.
 
 ## DESENVOLVIMENTO
 Como parte inicial do desenvolvimento das classes, foi elaborado um documento com as atualizações a serem feitas no projeto que inicialmente eram:
@@ -18,6 +18,12 @@ E juntamente disso, foi elaborado o seguinte diagrama de classes:
 Onde cada classe vai funcionar do seguinte modo: <br>
 A classe Evento guarda os eventos que ocorrem no jogo com seu nome, uma imagem do evento e sua descrição, ela teria a funcionalidade de um carrossel contando com métodos para avançar, voltar e mudar automaticamente o index. A classe foi implementada na página de mesmo nome, no entanto, a responsável por implementar esta classe desistiu de implementar por dificuldades, sequer pediu ajuda sobre como fazer o carrossel. <br>
 
-A classe Enduro guarda as informações sobre o jogo, contando com o titulo, a imagem do jogo, uma descrição detalhada, a desenvolvedora e o console em que ele está presente. A classe foi implementada na página inicial do aplicativo, com o uso  <br>
+A classe Enduro guarda as informações sobre o jogo, contando com o titulo, a imagem do jogo, uma descrição detalhada, a desenvolvedora e o console em que ele está presente. A classe foi implementada na página inicial do aplicativo substituindo informações antes presentes lá, no entanto foi necessário fazer alterações posteriores às da integrante responsável pela implementação desta classe por conta de erros cometidos por ela. <br>
+
+Código antes das alterações:
+![image](https://github.com/user-attachments/assets/165c1feb-fb7d-4ae8-8c2d-3d3ecd05d179)
+
+Código depois das alterações:
+![image](https://github.com/user-attachments/assets/ce1ac382-8dd5-48a0-86e5-ebd07efcdd5c)
 
 A classe JogoSimilar guarda os jogos que tem a temática similar a de Enduro tendo a funcionalidade de um carrossel informativo contendo o titulo, uma imagem, uma breve descrição, a desenvolvedora, os consoles que o jogo roda, o modo de jogo e os gêneros em que o jogo se encaixa e conta com os métodos de avançar, voltar e mudar automaticamente o index. A classe foi implementada no arquivo de mesmo nome, as instâncias foram feitas na página JogoSimPag - com ligação ao arquivo onde a classe está - usando uma lista e os métodos avancar e voltar foram também implementados, porém por dificuldades técnicas o método "mudarAutoJogoSim" não foi implementado (apesar de várias tentativas). <br>
