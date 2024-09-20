@@ -18,6 +18,8 @@ E juntamente disso, foi elaborado o seguinte diagrama de classes:
 Onde cada classe vai funcionar do seguinte modo: <br>
 A classe Evento guarda os eventos que ocorrem no jogo com seu nome, uma imagem do evento e sua descrição, ela teria a funcionalidade de um carrossel contando com métodos para avançar, voltar e mudar automaticamente o index. A classe foi implementada na página de mesmo nome, no entanto, a responsável por implementar esta classe desistiu de implementar por dificuldades, sequer pediu ajuda sobre como fazer o carrossel. <br>
 
+Notas: Não consegui implementar o carrocel pois não conseguia testar o app, porque tentando de várias formas não foi possível clonar o projeto corretamente, e mesmo pedindo ajuda para vário colegas incluse ao outro integrante não foi possível clonar o projeto, entao as alterações feitas foram as que não precisava testar o aplicativo.
+
 A classe Enduro guarda as informações sobre o jogo, contando com o titulo, a imagem do jogo, uma descrição detalhada, a desenvolvedora e o console em que ele está presente. A classe foi implementada na página inicial do aplicativo substituindo informações antes presentes lá, no entanto foi necessário fazer alterações posteriores às da integrante responsável pela implementação desta classe por conta de erros cometidos por ela. <br>
 
 Código antes das alterações:
